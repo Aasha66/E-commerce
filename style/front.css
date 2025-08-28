@@ -1,0 +1,82 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap'); */
+
+html{
+    height: 100%;
+}
+body{
+    
+  background-color:#f2f0ff;
+} 
+
+.home-section {
+  background-color: #fff;
+    text-align: center;
+    padding: 50px 0;
+    justify-content:start;
+  }
+  
+  .container {
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: space-around;
+    justify-content: center;
+}
+  .home-section h1{
+    font-size: 50px;
+    font-weight: bold;
+    color: #318216;
+    text-align: left;
+  }
+  .home-section p{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+
+/* login section */
+
+
+/* Footer starts from here */
+footer{
+    /* position: sticky; */
+    text-align: center;
+    padding-top: 30px;
+    margin-top: auto; 
+}
+
+footer li{
+    list-style: none;
+    display: inline-block;
+    margin: 10px;
+
+}
+.footer-icons a {
+    background:  rgb(96, 91, 91);
+    color: #272727;
+    padding: 15px;
+    border-radius: 100px;
+    display: flex;
+    font-size: 25px;
+}
+
+.footer-icons a:hover{
+    color: #fff;
+    /* color: #ebfceee2; */
+}
+
+.footer-copyright{
+    background-color:#1b8931;
+    padding: 15px;
+    margin-top:30px;
+}
+
+.footer-copyright p{
+    text-align: center;
+    margin-bottom: 2px;
+    color: #fff;
+}
+

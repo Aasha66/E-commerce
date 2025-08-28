@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: sans-serif;
+  }
+
+  .text{
+    text-align: center;
+    margin: 20px;
+  }
+  .container-fluid{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30rem;
+  }
+
+  .table{
+    border: 2px solid black;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* padding: 1rem; */
+  }
+
+  .bg-color{
+    background-color: brown;
+    padding: 1rem;
+  }
+
+  tbody{
+    background-color: azure;
+    box-sizing: border-box;
+    td{
+        border: 1px dotted black;
+    }
+  }
+
